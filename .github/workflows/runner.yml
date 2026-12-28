@@ -1,8 +1,7 @@
 name: Isolated Workflow Runner
 
 on:
-  schedule:
-    - cron: "23,53 * * * *"
+  # Schedule disabled: consolidated into the unified package runner to avoid duplicate runs / push races.
   workflow_dispatch:
     inputs:
       force_full_rebuild:
