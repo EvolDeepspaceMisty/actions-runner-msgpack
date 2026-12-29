@@ -1,4 +1,3 @@
-# Isolated Actions Runner
+# Isolated Actions Runner (Archived)
 
-Executes an external workflow inside an isolated local runner (`nektos/act` host mode).
-All target coordinates, credentials, and execution logs remain strictly isolated from this public repository.
+> This repository has been **archived** (read-only). Its workload has been consolidated into another runner repository. All secrets and scheduled workflows have been removed.
